@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+transcript.txt
+audio.webm
+audio.wav
+.venv/
